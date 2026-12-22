@@ -38,6 +38,6 @@
 
   if (skipBtn) { skipBtn.addEventListener('click', dismiss); }
 
-  // Safety net: never let the splash block the site for more than a few seconds.
+ 
   setTimeout(dismiss, 6000);
 })();
