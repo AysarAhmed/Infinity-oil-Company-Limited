@@ -1,0 +1,51 @@
+{
+  "posts": [
+    {
+      "id": "mfano-kituo-songwe",
+      "date": "2026-12-12",
+      "category": "Vituo",
+      "title": "[MFANO] Kituo kipya cha Infinity Oil kufunguliwa Songwe",
+      "summary": "Tunafurahi kutangaza kituo kipya chenye pampu za kisasa, duka dogo na huduma ya haraka kwa wateja wetu.",
+      "body": [
+        "Kituo kipya kina pampu nane za kisasa, duka dogo la huduma na eneo salama la kupumzikia madereva.",
+        "Wateja wa kwanza watapata zawadi maalum siku ya ufunguzi. Karibu ujionee huduma yetu ya saa 24."
+      ],
+      "image": "",
+      "link": {"label": "Tazama kwenye TikTok", "url": "https://www.tiktok.com/@infinity_oil"}
+    },
+    {
+      "id": "mfano-ofa-sikukuu",
+      "date": "2026-12-08",
+      "category": "Ofa",
+      "title": "[MFANO] Ofa ya Msimu wa Sikukuu kwa wateja wetu",
+      "summary": "Kila mteja atakayejaza mafuta kwa kiasi kilichowekwa anapata nafasi ya kushinda zawadi kila wiki.",
+      "body": [
+        "Kila risiti inayokidhi kiwango cha ofa ni nafasi moja ya kushinda. Washindi hutangazwa kila Ijumaa kupitia TikTok na Instagram yetu.",
+        "Ofa hii ipo katika matawi yote hadi mwisho wa mwaka."
+      ],
+      "image": ""
+    },
+    {
+      "id": "mfano-madawati-shule",
+      "date": "2026-12-01",
+      "category": "Jamii",
+      "title": "[MFANO] Infinity Oil yachangia madawati shule ya msingi",
+      "summary": "Kama sehemu ya kuijali jamii, tumekabidhi madawati kwa shule jirani na kituo chetu.",
+      "body": [
+        "Mkuu wa shule alishukuru kampuni na kuahidi kuyatunza madawati. Tutaendelea kusaidia jamii zinazotuzunguka."
+      ],
+      "image": ""
+    },
+    {
+      "id": "mfano-saa-mpya",
+      "date": "2026-11-24",
+      "category": "Matangazo",
+      "title": "[MFANO] Taarifa kwa wateja kuhusu huduma katika matawi",
+      "summary": "Matawi yetu yanaendelea kukuhudumia saa 24 kila siku ili safari yako isikwame.",
+      "body": [
+        "Vituo vyetu vimejiandaa kukuhudumia wakati wowote. Kwa taarifa ya tawi lako, piga simu au tuandikie WhatsApp."
+      ],
+      "image": ""
+    }
+  ]
+}
